@@ -14,12 +14,25 @@ the job, and every guide from the three packs is inside it, unchanged.
 ## Install
 
 ```sh
-npx skills add tanishqnarula12/design-instinct -g -y
+npx skills add tanishqnarula12/design-instinct
 ```
 
-`-g` installs it for every project (leave it out to install into the current project only). `npx skills` asks
-which of your agents to add it to; `--agent '*'` adds it to all of them, `--agent claude-code codex cursor` to
-those. To update later: `npx skills update xenio-frontend`.
+It asks you three things:
+
+1. **Which agents**: Claude Code, Codex, Cursor, Copilot, Gemini CLI, Antigravity… Space selects one,
+   Ctrl+A selects all, Enter confirms.
+2. **Where**: **Project** puts it in this folder (`.agents/skills/`, committed with your project, so your
+   team gets it too); **Global** puts it in your home folder (`~/.agents/skills/`, for every project).
+3. **How**: a symlink (recommended: one copy, updated in one place) or a copy for each agent.
+
+Already know your answers? Skip the questions:
+
+```sh
+npx skills add tanishqnarula12/design-instinct --agent claude-code codex -y      # these agents, this project
+npx skills add tanishqnarula12/design-instinct --agent '*' -g -y                # every agent, every project
+```
+
+To update later: `npx skills update xenio-frontend`.
 
 ## Works with
 
