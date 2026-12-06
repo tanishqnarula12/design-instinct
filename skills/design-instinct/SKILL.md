@@ -1,7 +1,7 @@
 ---
-name: xenio-frontend
+name: design-instinct
 description: >-
-  XENIO's front-end skill: Taste Skill, Emil Kowalski's design-engineering skills and the official GSAP skills in one.
+  Design Instinct, one front-end skill: Taste Skill, Emil Kowalski's design-engineering skills and the official GSAP skills in one.
   Use it for any front-end work: building, redesigning, polishing or reviewing a website, landing page, app screen or
   component; adding or fixing animation and motion (CSS, Framer Motion, GSAP, ScrollTrigger, React Native); interaction,
   gestures and UI feel; or when a page looks generic or "AI-made".
@@ -10,11 +10,11 @@ hooks:
   Stop:
     - hooks:
         - type: command
-          command: 'for f in ${CLAUDE_SKILL_DIR:+"$CLAUDE_SKILL_DIR/taste/taste-skill/scripts/gate.mjs"} ${CLAUDE_PROJECT_DIR:+"$CLAUDE_PROJECT_DIR/.claude/skills/xenio-frontend/taste/taste-skill/scripts/gate.mjs" "$CLAUDE_PROJECT_DIR/.agents/skills/xenio-frontend/taste/taste-skill/scripts/gate.mjs"} ${HOME:+"$HOME/.claude/skills/xenio-frontend/taste/taste-skill/scripts/gate.mjs" "$HOME/.agents/skills/xenio-frontend/taste/taste-skill/scripts/gate.mjs"}; do if [ -f "$f" ]; then exec node "$f" --hook claude; fi; done; exit 0'
+          command: 'for f in ${CLAUDE_SKILL_DIR:+"$CLAUDE_SKILL_DIR/taste/taste-skill/scripts/gate.mjs"} ${CLAUDE_PROJECT_DIR:+"$CLAUDE_PROJECT_DIR/.claude/skills/design-instinct/taste/taste-skill/scripts/gate.mjs" "$CLAUDE_PROJECT_DIR/.agents/skills/design-instinct/taste/taste-skill/scripts/gate.mjs"} ${HOME:+"$HOME/.claude/skills/design-instinct/taste/taste-skill/scripts/gate.mjs" "$HOME/.agents/skills/design-instinct/taste/taste-skill/scripts/gate.mjs"}; do if [ -f "$f" ]; then exec node "$f" --hook claude; fi; done; exit 0'
           timeout: 600
 ---
 
-# XENIO front-end
+# Design Instinct
 
 One skill made of three packs. This file only picks the right guide; the guides themselves are the packs' own
 `SKILL.md` files, copied unchanged into this folder. `<this skill>` below is the folder this file is in.
@@ -23,8 +23,8 @@ One skill made of three packs. This file only picks the right guide; the guides 
 
 1. Find the job in the table below, and read the guide it points to: `<this skill>/<path>` with your file-reading
    tool (in XENIO Code: the Skill tool with `file=<path>`). Read only the guides the job needs. If you were not
-   told where this folder is, it is the folder of this `SKILL.md`, usually one of `~/.agents/skills/xenio-frontend`,
-   `~/.claude/skills/xenio-frontend`, `.agents/skills/xenio-frontend` or `.claude/skills/xenio-frontend` (or your
+   told where this folder is, it is the folder of this `SKILL.md`, usually one of `~/.agents/skills/design-instinct`,
+   `~/.claude/skills/design-instinct`, `.agents/skills/design-instinct` or `.claude/skills/design-instinct` (or your
    agent's own skills folder); `ls` it to be sure. If your agent lists the guides below as skills of their own,
    loading one of them directly is the same thing.
 2. Follow that guide as if it had been loaded on its own. Where it says `<skill>`, "this folder" or

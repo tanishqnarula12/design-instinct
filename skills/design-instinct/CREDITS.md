@@ -1,6 +1,6 @@
 # Credits
 
-xenio-frontend bundles these skill packs, unchanged, under their own licenses. All the credit for them goes to their authors; xenio-frontend only adds the guide that picks between them.
+design-instinct bundles these skill packs, unchanged, under their own licenses. All the credit for them goes to their authors; design-instinct only adds the guide that picks between them.
 
 ## Taste Skill
 

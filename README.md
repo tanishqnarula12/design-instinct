@@ -1,4 +1,4 @@
-# xenio-frontend
+# design-instinct
 
 One agent skill for front-end work, made of three skill packs:
 
@@ -8,7 +8,7 @@ One agent skill for front-end work, made of three skill packs:
 | [Emil Kowalski's skills](https://github.com/emilkowalski/skills) | Emil Kowalski | design engineering and motion craft: when and how to animate, gestures, Apple-style feel, reviews, React Native |
 | [GSAP skills](https://github.com/greensock/gsap-skills) | GreenSock | the official GSAP guides: core, timelines, ScrollTrigger, plugins, React, Vue/Svelte, performance |
 
-Install it once and your agent sees a single skill, `xenio-frontend`. Its `SKILL.md` picks the right guide for
+Install it once and your agent sees a single skill, `design-instinct`. Its `SKILL.md` picks the right guide for
 the job, and every guide from the three packs is inside it, unchanged.
 
 ## Install
@@ -32,7 +32,7 @@ npx skills add tanishqnarula12/design-instinct --agent claude-code codex -y     
 npx skills add tanishqnarula12/design-instinct --agent '*' -g -y                # every agent, every project
 ```
 
-To update later: `npx skills update xenio-frontend`.
+To update later: `npx skills update design-instinct`.
 
 ## Works with
 
@@ -43,10 +43,10 @@ Gemini CLI, Windsurf, Antigravity, Goose, OpenCode, Roo, Kiro, Qwen Code, Hermes
 
 Checked:
 
-- **XENIO Code**: a live GSAP task loaded `xenio-frontend` without being told to, read `gsap/gsap-scrolltrigger`
+- **XENIO Code**: a live GSAP task loaded `design-instinct` without being told to, read `gsap/gsap-scrolltrigger`
   and `emil/animate` from it, and wrote code the guides call for (`gsap.matchMedia`, reduced motion).
-- **Claude Code**: listed as one skill, `xenio-frontend`.
-- **Hermes**: its recursive scan lists `xenio-frontend` and, grouped under it, the 30 guides inside it, all enabled.
+- **Claude Code**: listed as one skill, `design-instinct`.
+- **Hermes**: its recursive scan lists `design-instinct` and, grouped under it, the 30 guides inside it, all enabled.
 - **`npx skills` with `--agent '*'`**: installs into all 77 agents' folders.
 
 Two kinds of agents, both fine:
@@ -62,7 +62,7 @@ hook for Codex and Antigravity. Taste Skill needs Node 22+ and Chrome, Edge or C
 ## What's inside
 
 ```
-skills/xenio-frontend/
+skills/design-instinct/
   SKILL.md        the guide that picks a pack (and the list of every guide in it)
   taste/          Taste Skill, with its references, scripts and assets
   emil/           Emil Kowalski's 21 skills
@@ -86,5 +86,5 @@ folder still matches the pins. Only Python 3 and git are needed.
 ## Licenses
 
 The three packs are MIT-licensed and belong to their authors. Their license texts are in
-`skills/xenio-frontend/licenses/`, and `CREDITS.md` records where each one came from. The guide that picks between
+`skills/design-instinct/licenses/`, and `CREDITS.md` records where each one came from. The guide that picks between
 them and `scripts/sync.py` are MIT as well (`LICENSE`).

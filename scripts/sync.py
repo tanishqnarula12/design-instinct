@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Build the xenio-frontend skill from the packs in sources.json.
+"""Build the design-instinct skill from the packs in sources.json.
 
     python3 scripts/sync.py            # the commits pinned in sources.lock.json (a new source: its newest commit)
     python3 scripts/sync.py --update   # every source's newest commit on its ref, pinned again
     python3 scripts/sync.py --check    # change nothing: say whether the skill matches the pins
 
-Each pack's skills are copied unchanged into skills/xenio-frontend/<into>/<folder>/, its license into
-skills/xenio-frontend/licenses/, and the catalog in skills/xenio-frontend/SKILL.md and CREDITS.md are written again.
+Each pack's skills are copied unchanged into skills/design-instinct/<into>/<folder>/, its license into
+skills/design-instinct/licenses/, and the catalog in skills/design-instinct/SKILL.md and CREDITS.md are written again.
 Only the standard library and git are needed.
 """
 
@@ -117,10 +117,10 @@ def build(update: bool = False, check: bool = False) -> int:
     LOCK.write_text(json.dumps(new_lock, indent=2) + "\n")
     write_catalog(skill, catalog)
     (skill / "CREDITS.md").write_text(
-        "# Credits\n\nxenio-frontend bundles these skill packs, unchanged, under their own licenses. All the credit for "
-        "them goes to their authors; xenio-frontend only adds the guide that picks between them.\n\n" + "\n".join(credits))
+        "# Credits\n\ndesign-instinct bundles these skill packs, unchanged, under their own licenses. All the credit for "
+        "them goes to their authors; design-instinct only adds the guide that picks between them.\n\n" + "\n".join(credits))
     total = sum(len(r) for _, r in catalog)
-    print(f"xenio-frontend: {total} skills from {len(catalog)} packs")
+    print(f"design-instinct: {total} skills from {len(catalog)} packs")
     for src, rows in catalog:
         print(f"  {src['into']:<8} {len(rows):>3}  {src['repo']} @ {new_lock[src['id']]['commit'][:12]}")
     return 0

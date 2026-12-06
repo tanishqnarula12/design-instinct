@@ -1,6 +1,6 @@
 {
-  "skill": "xenio-frontend",
-  "about": "Every skill pack XENIO's front-end skill is made of. To add one: add an entry, then run python3 scripts/sync.py. 'skills' lists the upstream skill folders to take (\"*\": all of them); 'into' is the folder they go to inside the skill; 'ref' is the branch or tag followed (the exact commit is pinned in sources.lock.json).",
+  "skill": "design-instinct",
+  "about": "Every skill pack Design Instinct is made of. To add one: add an entry, then run python3 scripts/sync.py. 'skills' lists the upstream skill folders to take (\"*\": all of them); 'into' is the folder they go to inside the skill; 'ref' is the branch or tag followed (the exact commit is pinned in sources.lock.json).",
   "sources": [
     {
       "id": "taste",
