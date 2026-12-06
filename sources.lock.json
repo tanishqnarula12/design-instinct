@@ -1,0 +1,17 @@
+{
+  "taste": {
+    "repo": "Leonxlnx/taste-skill",
+    "ref": "main",
+    "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0"
+  },
+  "emil": {
+    "repo": "emilkowalski/skills",
+    "ref": "main",
+    "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf"
+  },
+  "gsap": {
+    "repo": "greensock/gsap-skills",
+    "ref": "main",
+    "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760"
+  }
+}

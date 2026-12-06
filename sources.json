@@ -1,0 +1,36 @@
+{
+  "skill": "xenio-frontend",
+  "about": "Every skill pack XENIO's front-end skill is made of. To add one: add an entry, then run python3 scripts/sync.py. 'skills' lists the upstream skill folders to take (\"*\": all of them); 'into' is the folder they go to inside the skill; 'ref' is the branch or tag followed (the exact commit is pinned in sources.lock.json).",
+  "sources": [
+    {
+      "id": "taste",
+      "title": "Taste Skill",
+      "repo": "Leonxlnx/taste-skill",
+      "ref": "main",
+      "path": "skills",
+      "skills": "*",
+      "into": "taste",
+      "use": "Building, redesigning or reviewing a whole website or landing page: layout, copy, photographs, sections, effects, and the finish gate that checks the page in a real browser."
+    },
+    {
+      "id": "emil",
+      "title": "Emil Kowalski's skills",
+      "repo": "emilkowalski/skills",
+      "ref": "main",
+      "path": "skills",
+      "skills": "*",
+      "into": "emil",
+      "use": "Design engineering and motion craft: whether and how to animate, easing and duration, gestures, Apple-style interaction, reviewing and fixing animations, layout shift, UI polish, React Native/Expo motion, Sonner toasts."
+    },
+    {
+      "id": "gsap",
+      "title": "GSAP skills (official, GreenSock)",
+      "repo": "greensock/gsap-skills",
+      "ref": "main",
+      "path": "skills",
+      "skills": "*",
+      "into": "gsap",
+      "use": "Writing GSAP code: tweens and easing, timelines, ScrollTrigger, plugins (Flip, SplitText, Draggable…), utils, React (useGSAP) and Vue/Svelte, and animation performance."
+    }
+  ]
+}
