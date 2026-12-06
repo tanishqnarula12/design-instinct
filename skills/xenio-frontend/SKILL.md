@@ -38,7 +38,8 @@ One skill made of three packs. This file only picks the right guide; the guides 
 
 | the job | start with | then, as needed |
 |---|---|---|
-| A whole site or landing page (new, redesign, "make it not look AI-made") | `taste/taste-skill/SKILL.md` | its references; `emil/emil-design-eng` for interaction polish |
+| A quick, basic or one-file page; a demo; a prototype | `emil/emil-design-eng/SKILL.md` | `taste/taste-skill/assets/starter.html` and `assets/system.css` as a base; `emil/animate` for its motion |
+| A whole company site or landing page, built to ship ("make it not look AI-made") | `taste/taste-skill/SKILL.md` | the references its steps name; `emil/emil-design-eng` for interaction polish |
 | Add motion or build an animation (web) | `emil/animate/SKILL.md` | `gsap/*` when the answer is GSAP; `emil/animation-performance` |
 | Scroll-driven: parallax, pinning, scrub, reveals | `gsap/gsap-scrolltrigger/SKILL.md` | `gsap/gsap-core`, `gsap/gsap-timeline` |
 | Sequenced, choreographed motion | `emil/choreograph/SKILL.md` | `gsap/gsap-timeline` |
@@ -51,6 +52,12 @@ One skill made of three packs. This file only picks the right guide; the guides 
 | React Native / Expo motion | `emil/animate-expo/SKILL.md` | `emil/mobile-native` |
 | Layout shift, UI that jumps | `emil/fix-layout-shift/SKILL.md` | |
 | Unsure which one fits | `emil/ask-emil/SKILL.md` | the full list below |
+
+**Quick page or full build?** Taste Skill is a full pipeline: deal scripts, dozens of references, a coined and searched
+brand name, a finish gate in a real browser. Use it when the user wants a site to ship. For a "basic", "simple" or
+"quick" page, a demo, or when your context is small, take the quick route above: write the page first (one file is
+fine), then polish. Either way, use the name the user gave; if there is none, a plain placeholder beats searching for
+one; and have a first version on disk early, improving it from there.
 
 Taste Skill is for whole pages; Emil's guides decide *whether and how* something should move; GSAP's guides
 are the API. They agree on the basics (animate transform and opacity, respect `prefers-reduced-motion`, keep
